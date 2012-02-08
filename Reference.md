@@ -100,7 +100,7 @@ Example:
 
 **start**
 
-Fired before the folded part is showed
+Fired before the folded page is showed.
 
 Example:
 ``$('selector').bind('start', function(e, turn) {
@@ -110,7 +110,7 @@ Example:
 				
 **end**
 
-Fired after the folded part is hidden
+Fired after the folded page is hidden.
 
 Example:
 ``$('selector').bind('end', function(e) {  });``
