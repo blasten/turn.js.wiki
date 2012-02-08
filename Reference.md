@@ -34,7 +34,7 @@ Example:
 
 **view**
 
-Gets the current view. A view is basically an array of two values, in wich the key 0 is the left page and 1 the right page.  Cases where there is only one page, the value will be zero.
+Gets the current view. A view is basically an array of two values, in which the key 0 is the left page and 1 the right page.  Cases where there is only one page, the value will be zero.
 
 Example: ``alert($('selector').turn('view'));``
 			
