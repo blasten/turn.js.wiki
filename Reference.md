@@ -59,7 +59,7 @@ Example: ``$('selector').turn('previous');``
 
 **stop**
 
-Stops the current animation.
+Stops the current page flip effect.
 
 Example: ``$('selector').turn('next').turn('stop');``
 	
