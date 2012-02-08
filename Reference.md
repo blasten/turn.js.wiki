@@ -80,7 +80,7 @@ Example: ``$('selector').turn('disable', true);``
 
 **turning**
 
-Fired before the page starts turning.
+Fired before a page starts turning.
 
 Example:
 
