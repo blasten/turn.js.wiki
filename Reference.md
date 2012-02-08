@@ -85,7 +85,7 @@ Fired before a page starts turning.
 Example:
 
 ``$('selector').bind('turning', function(e, page) {
-	console.log(page+' is going to turn... Bye...');
+	console.log(page+' says bye...');
 });``
 
 **turned**
