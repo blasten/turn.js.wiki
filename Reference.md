@@ -21,6 +21,7 @@ Parameters:
 
 **Calling methods or properties**
 
+Example: 
 ``$('selector').turn(property | method [, parameters]);``
 				
 
@@ -29,7 +30,8 @@ Parameters:
 
 Gets the current page.
 
-Example: ``alert($('selector').turn('page'));``
+Example: 
+``alert($('selector').turn('page'));``
 
 **view**
 
