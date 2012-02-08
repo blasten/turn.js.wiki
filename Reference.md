@@ -128,7 +128,7 @@ Page 2 -> .p2
 
 **.turn-page**
 
-All the pages use this subclass. You must use this subclass to define the size of the pages.
+All the pages use this subclass. You must use this subclass to define the size of every page.
 
 
 ##Examples
