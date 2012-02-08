@@ -47,7 +47,7 @@ Example: ``$('selector').turn('page', 2);``
 
 **next**
 
-Turns to the next view. This method does not turn to the next page, instead it turns to next view.
+Turns to the next view.
 
 Example: ``$('selector').turn('next'); ``
 
