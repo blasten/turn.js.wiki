@@ -102,6 +102,7 @@ Example:
 
 Fired before the folded part is showed
 
+Example:
 ``$('selector').bind('start', function(e, turn) {
 	console.log('Is it turning?' + turn); 
 });
@@ -111,6 +112,7 @@ Fired before the folded part is showed
 
 Fired after the folded part is hidden
 
+Example:
 ``$('selector').bind('end', function(e) {  });``
 		
 ## CSS SubClasses
