@@ -123,7 +123,7 @@ Example:
 
 **.p[0-9]+**
 
-Every page uses this subclass. You can use this subclass in order to add CSS attributes for a specific page.
+You can use this subclass in order to add CSS attributes in a specific page.
 
 Example:  
 
@@ -133,7 +133,7 @@ Page 2 -> .p2
 
 **.turn-page**
 
-All the pages use this subclass. You must use this subclass to define the size of every page.
+You must use this subclass to define the size of all the pages.
 
 
 ##Examples
