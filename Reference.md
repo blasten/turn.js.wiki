@@ -80,6 +80,14 @@ Example: ``$('selector').turn('disable', true);``
 
 **turning**
 
+Fired before the page starts turning.
+
+Example:
+
+``$('selector').bind('turned', function(e, page) {
+	console.log(page+' is going to turn... Bye...');
+});``
+
 **turned**
 
 Fired when a page has been turned.
@@ -119,4 +127,4 @@ Page 2 -> .p2
 
 **.turn-page**
 
-All the 
+All the pages use this subclass. You must use this subclass to define the size of the pages.
