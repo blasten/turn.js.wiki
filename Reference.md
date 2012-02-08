@@ -36,44 +36,51 @@ Example:
 
 Gets the current view. A view is basically an array of two values, in which the key [0] is the left page and [1] the right page.  Cases where there is only one page, the value will be zero.
 
-Example: ``alert($('selector').turn('view'));``
+Example:
+``alert($('selector').turn('view'));``
 			
 ## Methods
 **page**
 
 Turns to a specific page.
 
-Example: ``$('selector').turn('page', 2);``
+Example:
+``$('selector').turn('page', 2);``
 
 **next**
 
 Turns to the next view.
 
-Example: ``$('selector').turn('next'); ``
+Example:
+``$('selector').turn('next'); ``
 
 **previous**
 
 Turns to the previous view.
 
-Example: ``$('selector').turn('previous');``
+Example:
+``$('selector').turn('previous');``
 
 **stop**
 
 Stops the current page flip effect.
 
-Example: ``$('selector').turn('next').turn('stop');``
+Example:
+``$('selector').turn('next').turn('stop');``
 	
 **resize**
 
 Resets the size of all the wrappers used by turn.
 
+Example:
 ``$('selector').turn('resize');``
 				
 **disable**
 
 Disables and enables the effect.
 
-Example: ``$('selector').turn('disable', true);``
+Example:
+``$('selector').turn('disable', true);``
 
 ## Events
 
@@ -82,7 +89,6 @@ Example: ``$('selector').turn('disable', true);``
 Fired before a page starts turning.
 
 Example:
-
 ``$('selector').bind('turning', function(e, page) {
 	console.log(page+' says bye...');
 });``
@@ -92,7 +98,6 @@ Example:
 Fired when a page has been turned.
 
 Example:
-
 ``$('selector').bind('turned', function(e, page, pageObj) {
 	alert('Page turned to '+page);
 });``
