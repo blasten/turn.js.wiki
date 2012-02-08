@@ -130,3 +130,22 @@ Page 2 -> .p2
 **.turn-page**
 
 All the pages use this subclass. You must use this subclass to define the size of the pages.
+
+
+##Examples
+
+``$('selector').turn('next').turn('next');``
+
+Passes two views from the current one.
+
+``$('selector').turn('next').turn('previous');``
+
+Nothing happens.
+
+``$('selector').turn('next').turn('stop');``
+
+Passes the current view to the next one without page flip effect.
+
+
+
+
