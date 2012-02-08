@@ -21,7 +21,6 @@ Parameters:
 
 ###Calling methods or properties
 
-Example: 
 ``$('selector').turn(property | method [, parameters]);``
 				
 
