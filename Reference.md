@@ -22,8 +22,6 @@ Parameters:
 **Calling methods or properties**
 
 ``$('selector').turn(property | method [, parameters]);``
-
-_Scheme used for calling methods or getting properties_
 				
 
 ## Properties
