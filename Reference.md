@@ -1,4 +1,4 @@
-##Constructors
+##Constructor
 
 ``$('selector').turn([options]);``
 
@@ -19,7 +19,7 @@ Parameters:
 
 * acceleration (type: boolean, default: true)
 
-**Calling methods or properties**
+##Calling methods or properties
 
 Example: 
 ``$('selector').turn(property | method [, parameters]);``
