@@ -1,6 +1,6 @@
 There are two cases where you might need to add double pages:
 
-**1. Pages are static images**
+**1. The pages are static images**
 
 The solution is CSS Sprites, for example:
 
