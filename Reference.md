@@ -90,6 +90,7 @@ Example:
 **size**
 
 Changes the size of the publication.
+
 Example:
 ``$('selector').turn('size', 1000, 500);``
 
