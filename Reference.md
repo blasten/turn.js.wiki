@@ -45,12 +45,6 @@ Example:
 			
 ## Methods
 
-**size**
-
-Changes the size of the publication.
-Example:
-``$('selector').turn('size', 1000, 500);``
-
 **page**
 
 Turns to a specific page.
@@ -92,6 +86,12 @@ Disables and enables the effect.
 
 Example:
 ``$('selector').turn('disable', true);``
+
+**size**
+
+Changes the size of the publication.
+Example:
+``$('selector').turn('size', 1000, 500);``
 
 ## Events
 
@@ -160,6 +160,5 @@ Nothing happens.
 ``$('selector').turn('next').turn('stop');``
 
 Passes the current view to the next one without page flip effect.
-
 
 
