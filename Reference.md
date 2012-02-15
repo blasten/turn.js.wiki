@@ -11,6 +11,10 @@ Parameters:
 
 **options**
 
+* width  (type: number, default: $('selector').width())
+
+* height (type: number, default: $('selector').height())
+
 * page (type: number, default: 1)
 
 * shadows (type: boolean, default: true)
@@ -40,6 +44,13 @@ Example:
 ``alert($('selector').turn('view'));``
 			
 ## Methods
+
+**size**
+
+Changes the size of the publication.
+Example:
+``$('selector').turn('size', 1000, 500);``
+
 **page**
 
 Turns to a specific page.
@@ -149,7 +160,6 @@ Nothing happens.
 ``$('selector').turn('next').turn('stop');``
 
 Passes the current view to the next one without page flip effect.
-
 
 
 
