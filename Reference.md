@@ -11,9 +11,9 @@ Parameters:
 
 **options**
 
-* width  (type: number, default: $('selector').width())
+* width  (type: number, default: ``$('selector').width()``)
 
-* height (type: number, default: $('selector').height())
+* height (type: number, default: ``$('selector').height()``)
 
 * page (type: number, default: 1)
 
@@ -161,5 +161,4 @@ Nothing happens.
 ``$('selector').turn('next').turn('stop');``
 
 Passes the current view to the next one without page flip effect.
-
 
