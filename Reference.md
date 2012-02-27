@@ -31,7 +31,7 @@ Parameters:
 ## Properties
 **page**
 
-Gets the current page.
+Gets the current page. The page number must be a ``Number``
 
 Example: 
 ``alert($('selector').turn('page'));``
@@ -161,4 +161,3 @@ Nothing happens.
 ``$('selector').turn('next').turn('stop');``
 
 Passes the current view to the next one without page flip effect.
-
