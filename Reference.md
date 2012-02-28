@@ -31,7 +31,7 @@ Parameters:
 ## Properties
 **page**
 
-Gets the current page. The page number must be a ``Number``
+Gets the current page.
 
 Example: 
 ``alert($('selector').turn('page'));``
@@ -47,7 +47,7 @@ Example:
 
 **page**
 
-Turns to a specific page.
+Turns to a specific page. The page number must be a ``Number``
 
 Example:
 ``$('selector').turn('page', 2);``
