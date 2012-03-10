@@ -1,6 +1,6 @@
 **Features**
 
-* Shadows available for non-webkit browsers
+* Gradients available for non-webkit browsers
 
 * IE9 support
 
