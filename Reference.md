@@ -1,7 +1,7 @@
 ## Constructor<br />
-　$('selector').turn([options]);<br /><br />
+　$('selector').turn([options]);<br><br>
 　Creates an instance of turn.<br /><br />
-　Example: $('selector').turn({page:1});<br /><br />
+　Example: `$('selector').turn({page:1});`<br>
 　Parameters:<br />
 
 ### options
@@ -18,45 +18,45 @@
 ##  Properties<br />
 ### page<br />
 　Gets the current page.<br /><br />
-　Example: alert($('selector').turn('page'));<br />
+　Example: `alert($('selector').turn('page'));`
 ### view<br />
 　Gets the current view. A view is basically an array of two values, in which the key [0] is the left page and [1] the right page.<br />　 In cases where there is only one page, the value will be zero.<br /><br />
-　Example: alert($('selector').turn('view'));<br /><br />
+　Example: `alert($('selector').turn('view'));`
 ## Methods<br />
 ### page<br />
 　Turns to a specific page. The page number must be a Number<br /><br />
-　Example: $('selector').turn('page', 2);<br />
+　Example: `$('selector').turn('page', 2);`
 ### next<br />
 　Turns to the next view.<br /><br />
-　Example: $('selector').turn('next');<br />
+　Example: `$('selector').turn('next');`
 ### previous<br />
 　Turns to the previous view.<br /><br />
-　Example: $('selector').turn('previous');<br />
+　Example: `$('selector').turn('previous');`
 ### stop<br />
 　Stops the current page flip effect.<br /><br />
-　Example: $('selector').turn('next').turn('stop');<br />
+　Example: `$('selector').turn('next').turn('stop');`
 ### resize<br />
 　Resets the size of all the wrappers used by turn.<br /><br />
-　Example: $('selector').turn('resize');<br />
+　Example: `$('selector').turn('resize');`
 ### disable<br />
 　Disables and enables the effect.<br /><br />
-　Example: $('selector').turn('disable', true);<br /><br />
+　Example: `$('selector').turn('disable', true);`
 ### size<br />
 　Changes the size of the publication.<br /><br />
-　Example: $('selector').turn('size', 1000, 500);<br /><br />
+　Example: `$('selector').turn('size', 1000, 500);`
 ## Events<br />
 ### turning<br />
 　Fired before a page starts turning.<br /><br />
-　Example:$('selector').bind('turning', function(e, page) { console.log(page+' says bye...'); });<br />
+　Example:`$('selector').bind('turning', function(e, page) { console.log(page+' says bye...'); });`
 ### turned<br />
 　Fired when a page has been turned.<br /><br />
-　Example:$('selector').bind('turned', function(e, page, pageObj) { alert('Page turned to '+page); });<br />
+　Example:`$('selector').bind('turned', function(e, page, pageObj) { alert('Page turned to '+page); });`
 ### start<br />
 　Fired before the folded page is showed.<br /><br />
-　Example:$('selector').bind('start', function(e, turn) { console.log('Is it turning?' + turn); });<br />
+　Example:`$('selector').bind('start', function(e, turn) { console.log('Is it turning?' + turn); });`
 ### end<br />
 　Fired after the folded page is hidden.<br /><br />
-　Example: $('selector').bind('end', function(e) { });<br /><br />
+　Example: `$('selector').bind('end', function(e) { });`
 ## CSS SubClasses<br />
 ### .p[0-9]+<br />
 　You can use this subclass in order to add CSS attributes in a specific page.<br /><br />
