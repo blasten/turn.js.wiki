@@ -3,15 +3,16 @@
 　Creates an instance of turn.<br /><br />
 　Example: $('selector').turn({page:1});<br /><br />
 　Parameters:<br />
-### options<br />
-<p>
-　* width (type: number, default: $('selector').width())<br /><br />
-　* height (type: number, default: $('selector').height())<br /><br />
-　* page (type: number, default: 1)<br /><br />
-　* gradients (type: boolean, default: true)<br /><br />
-　* duration (type: number, default: 600)<br /><br />
-　* acceleration (type: boolean, default: true)<br /><br />
-</p>
+
+### options
+
+* width (type: number, default: $('selector').width())
+* height (type: number, default: $('selector').height())
+* page (type: number, default: 1)
+* gradients (type: boolean, default: true)
+* duration (type: number, default: 600)
+* acceleration (type: boolean, default: true)
+
 ### Calling methods or properties<br />
 　$('selector').turn(property | method [, parameters]);<br /><br />
 ##  Properties<br />
