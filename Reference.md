@@ -12,7 +12,7 @@
 * height - Defines the height, default: $('selector').height()
 * inclination (r3) - Defines the inclination of the folded page when turing, default: 0
 * page - Defines the initial page, default: 1
-* page - Sets the number of pages, default: $('selector').children().length
+* pages - Sets the number of pages, default: $('selector').children().length
 * when (r3) - Defines the events (see the _Event_ section for more), default: empty object
 * width - Defines the width, $('selector').width()
 
