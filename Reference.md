@@ -8,7 +8,7 @@
 　* width (type: number, default: $('selector').width())<br /><br />
 　* height (type: number, default: $('selector').height())<br /><br />
 　* page (type: number, default: 1)<br /><br />
-　* gradient (type: boolean, default: true)<br /><br />
+　* gradients (type: boolean, default: true)<br /><br />
 　* duration (type: number, default: 600)<br /><br />
 　* acceleration (type: boolean, default: true)<br /><br />
 </p>
