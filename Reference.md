@@ -94,8 +94,7 @@
 ## Events<br />
 turn.js allows you to define events in two different ways:
 
-1. Using the options
-You can use the reserved key `when` within your options for the initial configuration.
+1. You can use the reserved key `when` within your `options` for the initial configuration.
 
 `$('#selector').turn({when: {turn: function(e, page, view){ alert('page'+page);  }}};`
 
