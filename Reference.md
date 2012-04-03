@@ -94,7 +94,7 @@
 　`$('selector').turn('stop');`
 
 ## Events<br />
-turn.js allows you to define events in two different ways:
+Turn.js allows you to define events in two different ways:
 
 1. You can use the reserved key `when` within your `options` for the initial configuration.
 
