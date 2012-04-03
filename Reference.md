@@ -40,11 +40,11 @@
  `$('selector').turn('addPage', element[, pageNumber]);`
 
 ### animating<br />
-　Detects if there is an animation<br /><br />
+　Detects if there is an animation.<br /><br />
 　`$('selector').turn('animating');`
 
 ### display (r3)<br />
-　Sets the display. The possible values are double and single<br /><br />
+　Sets the display. The possible values are `double` and `single`.<br /><br />
 　`$('selector').turn('display', displayMode);`
 
 ### disable<br />
