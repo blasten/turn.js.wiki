@@ -70,4 +70,4 @@ Result after 1000 pages:
 
 ![Memory test](http://turnjs.com/pics/memory-test.png)
 
-As you can see the memory still grow but at a low rate, it is because turn.js is still keeping in memory the page element you created when you the method `addPage` was called. If you want to remove it, you can call use `delete $('#book').data().pageObjs[pageNumber];`
+As you can see the memory still grows but at a low rate, it is because turn.js is still keeping in memory the page element you created when you the method `addPage` was called. If you want to remove it, you can call use `delete $('#book').data().pageObjs[pageNumber];`
