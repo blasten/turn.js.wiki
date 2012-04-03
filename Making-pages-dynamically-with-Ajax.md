@@ -54,7 +54,7 @@ As you see, it is pretty simple and flexible for any implementation.  For exampl
 ### What is going on the memory
 
 In order to inspect the data in memory, you can explore `$('#book').data()`
-
+<!--
 ### Checking any memory leaking problem
 
 Let's create a function that move to next page every 500 microseconds.
@@ -71,3 +71,4 @@ Result after 1000 pages:
 ![Memory test](http://turnjs.com/pics/memory-test.png)
 
 As you can see the memory still grows but at a low rate, it is because turn.js is still keeping in memory the page element you created when the method `addPage` was called. If you want to remove it, you can use `delete $('#book').data().pageObjs[pageNumber];`
+-->
