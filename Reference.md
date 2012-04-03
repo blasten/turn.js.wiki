@@ -18,7 +18,7 @@
 
 ##  Properties<br />
 ### display<br />
-　Gets the current display. The possible values are <br /><br />
+　Gets the current display. The possible values are `double` and `single`.<br /><br />
 　`$('selector').turn('display');`
 
 ### page<br />
