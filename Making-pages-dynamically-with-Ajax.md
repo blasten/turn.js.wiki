@@ -2,11 +2,11 @@ The first release of turn.js introduced a pretty simple way for adding new pages
 
 In order to create pages dynamically, turn.js includes the ability to set an arbitrary number of pages during runtime.
 
-It also comes with an internal garbage collection system that removes objects from memory that are not longer necessary for the reader.  Therefore, turn.js is now keeping in DOM and references for only 6 pages.   Let’s take an example:
+It also comes with an internal garbage collection system that removes objects from memory that are not longer necessary for the reader.  Therefore, turn.js is now keeping in DOM and references for only 6 pages. Let’s take an example:
 
-If our reader is currently in the page 6, the view for that page will be `6,7`.  From `6-7`, turn.js wants to keep in memory 4 pages more. Therefore, our DOM and JavaScript cache will have the pages `[4, 5, 6, 7, 8, 9]` inclusive.  For instance, if our reader is in page 1, the pages to keep in DOM are `[1,2,3,4,5,6]`.  
+If our reader is currently in the page 6, the view for that page will be `6,7`.  From `6-7`, turn.js wants to keep in memory 4 more pages. Therefore, our DOM and JavaScript cache will have the pages `[4, 5, 6, 7, 8, 9]`.  For instance, if our reader is in page 1, the pages to keep in DOM are `[1, 2, 3, 4, 5, 6]`.  
 
-In context, these pages in DOM are called range. That is, our range will be an array of two values where the first value is the first page and the second one the last page.
+In context, these pages in DOM are called range. That is, our range will be an array of two values where the first one is the first page and the second one the last page.
 
 
 ### Let’s go to code
