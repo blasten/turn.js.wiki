@@ -4,7 +4,7 @@ In order to create pages dynamically, turn.js includes the ability to set an arb
 
 It also comes with an internal garbage collection system that removes objects from memory that are not longer necessary for the reader.  Therefore, turn.js is now keeping in DOM and references for only 6 pages.   Let’s take an example:
 
-If our reader is currently in the page 6, the view for that page will be `6,7`.  From `6-7`, turn.js wants to keep in memory 4 pages more. Therefore, our DOM will have the pages `[4, 5, 6, 7, 8, 9]` inclusive.  For instance, if our reader is in page 1, the pages to keep in DOM are `[1,2,3,4,5,6]`.  
+If our reader is currently in the page 6, the view for that page will be `6,7`.  From `6-7`, turn.js wants to keep in memory 4 pages more. Therefore, our DOM and JavaScript cache will have the pages `[4, 5, 6, 7, 8, 9]` inclusive.  For instance, if our reader is in page 1, the pages to keep in DOM are `[1,2,3,4,5,6]`.  
 
 In context, these pages in DOM are called range. That is, our range will be an array of two values where the first value is the first page and the second one the last page.
 
