@@ -13,7 +13,7 @@ In context, these pages in DOM are called range. That is, our range will be an a
 
 We are going to use the sample called ‘bible’, which comes with turn.js
 
-Create a book and set 1000 pages.
+Firstly, we create a book and set 1000 pages.
 
 `$('#book').turn({pages: 1000});`
 
@@ -21,7 +21,7 @@ We can also call the method `pages` in order to set the amount of pages.  Notice
 
 `$('#book').turn(‘pages’, 1000);`
 
-Then, to create pages dynamically, we have to add a listener to the ‘turning’ event and there we want to read the range of pages that the reader will need. We also need a loop to inspect every page independently and for each page ask if that page is already in the reader, if not we need to add that page.  
+Secondly, to create pages dynamically, we have to add a listener to the ‘turning’ event and there we want to read the range of pages that the reader will need. We also need a loop to inspect every page independently and for each page ask if that page is already in the reader, if not we need to add that page.  
 <pre>
 $('#book').bind(‘turning’, function(e) {
   var range = $(this).turn('range', page);
