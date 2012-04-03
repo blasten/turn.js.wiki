@@ -13,7 +13,7 @@ In context, these pages in DOM are called range. That is, our range will be an a
 
 We are going to use the sample called ‘bible’, which comes with turn.js
 
-Firstly, we create a book and set 1000 pages.
+Firstly, we create a book with 1000 pages.
 
 `$('#book').turn({pages: 1000});`
 
