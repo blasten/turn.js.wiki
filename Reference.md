@@ -1,3 +1,5 @@
+**Browse the turn.js API**
+
 ### Constructor<br />
 　$('selector').turn([options]);<br><br>
 　Creates an instance of turn. <br /><br />
