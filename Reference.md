@@ -43,7 +43,7 @@
 　Detects if there is an animation<br /><br />
 　`$('selector').turn('animating');`
 
-### display<br />
+### display (r3)<br />
 　Sets the display. The possible values are double and single<br /><br />
 　`$('selector').turn('display', displayMode);`
 
