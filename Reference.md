@@ -1,7 +1,7 @@
 **Browse the turn.js API**
 
 ### Constructor<br />
-　$('selector').turn([options]);<br><br>
+　`$('selector').turn([options]);`<br><br>
 　Creates an instance of turn. <br /><br />
 　Example: `$('selector').turn({page:1});`<br>
 
@@ -11,12 +11,12 @@
 * display (r3) - Defines the initial display, default:double
 * duration - Sets the duration of the effect in microseconds, default: 600
 * gradients - Sets the gradient mode, default: true
-* height - Defines the height, default: $('selector').height()
+* height - Defines the height, default: `$('selector').height()`
 * inclination (r3) - Defines the inclination of the folded page when turning, default: 0
 * page - Defines the initial page, default: 1
-* pages - Sets the number of pages, default: $('selector').children().length
+* pages - Sets the number of pages, default: `$('selector').children().length`
 * when (r3) - Defines the events (see the _Event_ section for more), default: empty object
-* width - Defines the width, $('selector').width()
+* width - Defines the width, `$('selector').width()`
 
 ##  Properties<br />
 ### display<br />
