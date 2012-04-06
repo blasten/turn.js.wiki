@@ -10,4 +10,6 @@ Hard effect: `<div class="material-carton"></div>`
 
 * IE Support.
 
-More suggestions?  Send your suggestions to blasten -at- gmail -dot- com
+**More suggestions?**
+
+Send your suggestions to blasten -at- gmail -dot- com
