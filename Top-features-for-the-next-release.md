@@ -8,7 +8,7 @@ Hard effect: `<div class="material-carton"></div>`
 
 * `FPS` option.
 
-* IE Support.
+* IE7 & 8 Support.
 
 **More suggestions?**
 
