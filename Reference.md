@@ -17,7 +17,6 @@
 * pages - Sets the number of pages, default: `$('selector').children().length`
 * when (r3) - Defines the events (see the _Event_ section for more), default: empty object
 * width - Defines the width, `$('selector').width()`
-* corners - Defines which corners can be set as active, default: {backward: ['bl', 'tl'],forward: ['br', 'tr'],all: ['tl', 'bl', 'tr', 'br']}
 
 ##  Properties<br />
 ### display<br />
