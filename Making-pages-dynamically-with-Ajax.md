@@ -22,22 +22,22 @@ We can also call the method `pages` in order to set the amount of pages.  Notice
 `$('#book').turn(‘pages’, 1000);`
 
 Secondly, to create pages dynamically, we have to add a listener to the ‘turning’ event and there we want to read the range of pages that the reader will need. We also need a loop to inspect every page independently and for each page ask if that page is already in the reader, if not we need to add that page.  
-<pre>
-$('#book').bind(‘turning’, function(e) {
+```javascript
+$('#book').bind('turning', function(e) {
   var range = $(this).turn('range', page);
-  for (page = range[0]; page&lt;=range[1]; page++)
+  for (page = range[0]; page<=range[1]; page++)
     addPage(page, $(this));
 });
-</pre>
+```
 
 Then define the `addPage` function:
 
-<pre>
+```javascript
 function addPage(page, book) {
    // Check if the page is not in the book
   if (!book.turn('hasPage', page)) {
     // Create an element for this page
-    var element = $('&lt;div /&gt;').html('Loading…');
+    var element = $('<div />').html('Loading…');
     // Add the page
     book.turn('addPage', element, page);
     // Get the data for this page	
@@ -47,7 +47,7 @@ function addPage(page, book) {
      });
    }
 }
-</pre>
+```
 
 As you see, it is pretty simple and flexible for any implementation.  For example, if you are loading data from the server with XHR, you can consider just one request per range.
 
@@ -59,12 +59,12 @@ In order to inspect the data in memory, you can explore `$('#book').data()`
 
 Let's create a function that move to next page every 500 microseconds.
 
-<pre>
+```javascript
 function memoryLeakingTest() {
  $('#book').turn('next');
    setTimeout(memoryLeakingTest, 500);
 }
-</pre>
+```
 
 Result after 1000 pages:
 
