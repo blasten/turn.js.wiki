@@ -23,7 +23,7 @@ We can also call the method `pages` in order to set the amount of pages.  Notice
 
 Secondly, to create pages dynamically, we have to add a listener to the ‘turning’ event and there we want to read the range of pages that the reader will need. We also need a loop to inspect every page independently and for each page ask if that page is already in the reader, if not we need to add that page.  
 ```javascript
-$('#book').bind('turning', function(e) {
+$('#book').bind('turning', function(e, page) {
   var range = $(this).turn('range', page);
   for (page = range[0]; page<=range[1]; page++)
     addPage(page, $(this));
