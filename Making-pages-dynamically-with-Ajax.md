@@ -9,7 +9,7 @@ If our reader is currently in the page 6, the view for that page will be `6,7`. 
 In context, these pages in DOM are called range. That is, our range will be an array of two values where the first one is the first page and the second one the last page.
 
 
-### Let’s go to code
+### Let’s code
 
 We are going to use the sample called ‘bible’, which comes with turn.js
 
