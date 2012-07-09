@@ -1,5 +1,5 @@
-**Browse the turn.js API**
-
+**A new documentation is available on http://turnjs.com/docs**
+***
 ### Constructor<br />
 　`$('selector').turn([options]);`<br><br>
 　Creates an instance of turn. <br /><br />
