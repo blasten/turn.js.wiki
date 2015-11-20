@@ -161,7 +161,7 @@ _Arguments_
 　**Page 1** -> .p1 -> `$('selector .p1')`<br />
 　**Page 2** -> .p2 -> `$('selector .p2')`<br />
 
-### .turn-page<br />
+### .page<br />
 　A common subclass for every page.<br /><br />
 
 ## Tips<br />
